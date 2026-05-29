@@ -1,0 +1,127 @@
+
+.calendar-container {
+    width: 50%;
+    flex-grow: 1;
+    overflow-y: auto;
+    margin: 20px auto;
+    padding: 15px;
+    background: #f7f7f7;
+    border-radius: 12px;
+    direction: rtl;
+    font-family: sans-serif;
+}
+
+/* هدر */
+.calendar-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    background: #179881;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.calendar-title {
+    font-size: 30px;
+    font-weight: bold;
+}
+.cal-btn {
+    font-size: 24px;
+    background: #ffffff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    line-height: 1;
+}
+.cal-btn:hover{
+    background: #d1ddf5;
+}
+
+/* روزهای هفته */
+.calendar-weekdays {
+    font-size: 25px;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background: #d1ddf5;
+    color: #177998;
+    padding: 10px 0;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+/* روزهای ماه */
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-gap: 10px;
+
+}
+
+.calendar-days div {
+    background: #e3e2e2;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    font-size: 20px;
+    position: relative;
+
+}
+
+.calendar-days div:hover {
+    background: #e8f0ff;
+}
+
+.calendar-days .empty {
+    background: transparent;
+    box-shadow: none;
+}
+.today {
+    color: #179881 !important;
+    background: #CBFFF6 !important;
+}
+.today div:hover{
+    background: #8af6e2 !important;
+}
+
+.shamsi {
+    font-size: 30px;
+    font-weight: bold;
+
+}
+.today div{
+    background: #CBFFF6 !important;
+}
+
+.over-date{
+    box-shadow: none !important;
+    display: block;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+    position: relative;
+    top: -10px;
+}
+.over-date span{
+
+}
+.miladi, .ghamrari {
+    display: inline-block;
+
+}
+
+.empty:hover {
+     background-color: #f7f7f7 !important;
+ }
+
+
